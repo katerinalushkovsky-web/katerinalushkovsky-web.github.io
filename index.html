@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Екатерина Лушковская</title>
-<meta name="claude:search" content="Сайт эксперта, который запускает новые продукты и делает действующие прибыльнее: две возможности для сотрудничества, практические примеры и контакты. Тёмная страница с крупной широкой типографикой, красным акцентом и анимированными схемами.">
+<meta name="claude:search" content="Сайт эксперта, который запускает продукты и увеличивает прибыль: два направления работы, кейсы и контакты. Тёмная страница с крупной широкой типографикой, красным акцентом и анимированными схемами.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
@@ -181,6 +181,8 @@ footer{padding:28px max(5vw,18px) calc(28px + env(safe-area-inset-bottom,0px));c
 .draw2{transform-box:fill-box;transform-origin:50% 100%}
 @media(prefers-reduced-motion:no-preference){.play .draw2{animation:grow .9s cubic-bezier(.3,1.3,.5,1) both}@keyframes grow{from{transform:scaleY(0)}}}
 .end .wrap{width:100%}
+.hero h1 .ln:last-child span{color:inherit}.hero h1 em{font-style:normal;color:var(--acc)}
+@media(max-width:480px){.hero h1{font-size:9vw}}
 
 .pain h2{font-size:clamp(32px,4.6vw,64px)}
 .pain .lines p{position:relative;padding-left:34px}
@@ -230,7 +232,7 @@ footer{padding:28px max(5vw,18px) calc(28px + env(safe-area-inset-bottom,0px));c
 <header class="hero band">
  <div class="wrap">
   <div>
-   <h1><span class="ln"><span>Запускаю новые продукты.</span></span><span class="ln"><span>Делаю действующие</span></span><span class="ln"><span>прибыльнее.</span></span></h1>
+   <h1><span class="ln"><span>Запускаю продукты.</span></span><span class="ln"><span>Увеличиваю <em>прибыль</em>.</span></span></h1>
    <div class="btns"><a class="btn" href="#contact">Обсудить совместный проект <span aria-hidden="true">→</span></a></div>
   </div>
   <div class="field" aria-hidden="true"><canvas id="cv"></canvas></div>
@@ -241,8 +243,8 @@ footer{padding:28px max(5vw,18px) calc(28px + env(safe-area-inset-bottom,0px));c
  <div class="wrap">
   <h2>Направления работы</h2>
   <div class="grid">
-   <div class="dir"><div data-play><svg viewBox="0 0 400 160" aria-hidden="true"><circle cx="40" cy="80" r="8" fill="#f4f2ee"/><path class="draw" d="M56 80H150" stroke="#55555c" stroke-width="1.5" stroke-dasharray="1" pathLength="1" fill="none"/><rect class="draw" style="animation-delay:.5s" x="160" y="40" width="80" height="80" rx="10" fill="none" stroke="#f4f2ee" stroke-width="2" pathLength="1" stroke-dasharray="1"/><rect class="pop" style="animation-delay:1.2s" x="172" y="52" width="56" height="56" rx="6" fill="#ff3b1f"/><path class="draw" style="animation-delay:1.5s" d="M250 80H330" stroke="#ff3b1f" stroke-width="2" pathLength="1" stroke-dasharray="1" fill="none"/><path class="pop" style="animation-delay:1.9s" d="M330 70l16 10-16 10z" fill="#ff3b1f"/><text x="40" y="140" font-size="16" text-anchor="middle" fill="#9b988f" font-family="Onest,system-ui,sans-serif">идея</text><text x="200" y="140" font-size="16" text-anchor="middle" fill="#9b988f" font-family="Onest,system-ui,sans-serif">продукт</text><text x="338" y="140" font-size="16" text-anchor="middle" fill="#9b988f" font-family="Onest,system-ui,sans-serif">запуск</text></svg></div><h3>Создать новый источник выручки</h3><p>У компании уже есть клиенты, ресурсы и инфраструктура. Что ещё можно им предложить? На каких новых продуктах или услугах построить дополнительный бизнес?</p><a class="more" href="#ex-new">Кейсы →</a></div>
-   <div class="dir red"><div data-play><svg viewBox="0 0 400 160" aria-hidden="true"><line x1="20" y1="40" x2="380" y2="40" stroke="#ffffff" stroke-opacity=".18"/><line x1="20" y1="80" x2="380" y2="80" stroke="#ffffff" stroke-opacity=".18"/><line x1="20" y1="120" x2="380" y2="120" stroke="#ffffff" stroke-opacity=".18"/><path class="draw" d="M20 128L90 118L150 124L200 96L260 84L320 54L380 30" stroke="#fff" stroke-width="3" fill="none" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/><circle class="pop" style="animation-delay:1.3s" cx="380" cy="30" r="7" fill="#fff"/></svg></div><h3>Увеличить отдачу от действующего бизнеса</h3><p>Компания уже продаёт продукт, но использует не весь потенциал спроса. Какие изменения позволят продавать больше существующим и новым клиентам?</p><a class="more" href="#ex-grow">Кейсы →</a></div>
+   <div class="dir"><div data-play><svg viewBox="0 0 400 160" aria-hidden="true"><circle cx="40" cy="80" r="8" fill="#f4f2ee"/><path class="draw" d="M56 80H150" stroke="#55555c" stroke-width="1.5" stroke-dasharray="1" pathLength="1" fill="none"/><rect class="draw" style="animation-delay:.5s" x="160" y="40" width="80" height="80" rx="10" fill="none" stroke="#f4f2ee" stroke-width="2" pathLength="1" stroke-dasharray="1"/><rect class="pop" style="animation-delay:1.2s" x="172" y="52" width="56" height="56" rx="6" fill="#ff3b1f"/><path class="draw" style="animation-delay:1.5s" d="M250 80H330" stroke="#ff3b1f" stroke-width="2" pathLength="1" stroke-dasharray="1" fill="none"/><path class="pop" style="animation-delay:1.9s" d="M330 70l16 10-16 10z" fill="#ff3b1f"/><text x="40" y="140" font-size="16" text-anchor="middle" fill="#9b988f" font-family="Onest,system-ui,sans-serif">идея</text><text x="200" y="140" font-size="16" text-anchor="middle" fill="#9b988f" font-family="Onest,system-ui,sans-serif">продукт</text><text x="338" y="140" font-size="16" text-anchor="middle" fill="#9b988f" font-family="Onest,system-ui,sans-serif">запуск</text></svg></div><h3>Создать новый источник выручки</h3><p>Продукта ещё нет. Определяю, на чём компания может построить дополнительный бизнес, и вывожу его на рынок.</p><a class="more" href="#ex-new">Кейсы →</a></div>
+   <div class="dir red"><div data-play><svg viewBox="0 0 400 160" aria-hidden="true"><line x1="20" y1="40" x2="380" y2="40" stroke="#ffffff" stroke-opacity=".18"/><line x1="20" y1="80" x2="380" y2="80" stroke="#ffffff" stroke-opacity=".18"/><line x1="20" y1="120" x2="380" y2="120" stroke="#ffffff" stroke-opacity=".18"/><path class="draw" d="M20 128L90 118L150 124L200 96L260 84L320 54L380 30" stroke="#fff" stroke-width="3" fill="none" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/><circle class="pop" style="animation-delay:1.3s" cx="380" cy="30" r="7" fill="#fff"/></svg></div><h3>Увеличить отдачу от действующего бизнеса</h3><p>Продукт уже продаётся, но приносит меньше, чем может. Нахожу, где компания теряет выручку, и перестраиваю продукт и продажи под реальный спрос.</p><a class="more" href="#ex-grow">Кейсы →</a></div>
   </div>
  </div>
 </section>
